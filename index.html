@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élégance Studio - Beauté Ongles, Cils & Coiffure</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        header {
+            background: #ffdde1;
+            color: #333;
+            padding: 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: #b03060;
+        }
+        header p {
+            margin: 0.3rem 0 0;
+            font-style: italic;
+            color: #555;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #b03060;
+        }
+        nav a {
+            color: white;
+            padding: 1rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #d64d7f;
+        }
+        .hero {
+            background: url('https://images.pexels.com/photos/3993445/pexels-photo-3993445.jpeg?auto=compress&cs=tinysrgb&w=1600') no-repeat center center/cover;
+            color: white;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.3rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .service {
+            background: #fff0f5;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+        .service img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background: #b03060;
+            color: white;
+            text-align: center;
+            padding: 1.2rem;
+        }
+        footer p {
+            margin: 0.5rem 0;
+        }
+        .contact {
+            background: #fff0f5;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+        form input, form textarea, form button {
+            width: 100%;
+            margin-bottom: 1rem;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            background: #b03060;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        form button:hover {
+            background: #d64d7f;
+        }
+        h2 {
+            margin-top: 0;
+            color: #b03060;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>Élégance Studio</h1>
+        <p>Ongles • Cils • Coiffure • Beauté</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h2>Révélez votre beauté</h2>
+        <p>Des prestations haut de gamme pour sublimer votre style</p>
+    </section>
+
+    <div class="container">
+        <!-- SERVICES -->
+        <section id="services">
+            <h2>Nos Services</h2>
+            <div class="services">
+                <div class="service">
+                    <img src="https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cils">
+                    <h3>Extensions de Cils</h3>
+                    <p>Des cils plus longs et plus volumineux pour un regard irrésistible.</p>
+                </div>
+                <div class="service">
+                    <img src="https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ongles">
+                    <h3>Manucure & Ongles</h3>
+                    <p>Des ongles soignés et élégants avec des finitions modernes et créatives.</p>
+                </div>
+                <div class="service">
+                    <img src="https://images.pexels.com/photos/3993446/pexels-photo-3993446.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coiffure">
+                    <h3>Coiffure</h3>
+                    <p>Coiffures tendance et personnalisées pour toutes occasions.</p>
+                </div>
+                <div class="service">
+                    <img src="https://images.pexels.com/photos/3992874/pexels-photo-3992874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Beauté complète">
+                    <h3>Soins Beauté</h3>
+                    <p>Un moment de détente et de mise en valeur pour révéler votre féminité.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>À propos de nous</h2>
+            <p>
+                Élégance Studio est un salon de beauté moderne dédié aux femmes.  
+                Nous proposons des services de qualité dans un cadre chaleureux et élégant.  
+                Notre mission : sublimer votre beauté naturelle avec passion et professionnalisme.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <div class="contact">
+                <form>
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea rows="5" placeholder="Votre message"></textarea>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Élégance Studio - Tous droits réservés</p>
+        <p>📞 06 12 34 56 78 | ✉️ contact@elegance-studio.fr</p>
+    </footer>
+</body>
+</html>
